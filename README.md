@@ -119,7 +119,4 @@ The analysis was performed using **Google Colab** and focuses on **Exploratory D
 
 **Kunaal**  
 B.Tech (CSE) — Data Science & Artificial Intelligence  
-📧 [Your Email]  
-📍 [Your University Name]  
-
 ---
